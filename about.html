@@ -39,7 +39,7 @@
 
 
   <!----------image slider------------>
-  <div id="carouselExampleSlidesOnly" class="carousel slide" data-ride="carousel">
+  <div id="carouselExampleSlidesOnly" class="carousel slide carousel-fade" data-interval="2000" data-ride="carousel">
     <div class="carousel-inner">
       <div class="carousel-item active">
         <img class="d-block w-100" src="./images/schfront.jpg">
@@ -109,7 +109,7 @@
           </li>
           <li class="nav-item">
             <a class="nav-link" href="./academics.html">E-Portal</a>
-          </li>  <!--
+          </li>  
           <li class="nav-item">
             <a class="nav-link " href="./gallery.html">Gallery</a>
           </li>
@@ -119,7 +119,7 @@
           </li>
           <li class="nav-item">
             <a class="nav-link " href="./hostelAccomodation.html">Hostel Accomodation</a>
-          </li> -->
+          </li> 
           <li class="nav-item">
             <a class="nav-link" href="./contact-us.html">Contact us</a>
           </li>
@@ -151,10 +151,10 @@
                 <a href="./academics.html">
                   <li class="list-group-item ">E-Portal</li>
                 </a>
-                <!--
+               
                 <a href="./gallery.html"><li class="list-group-item ">Gallery </li></a>
                 <a href="./newsAndEvents.html"><li class="list-group-item ">News &amp; Events</li></a>
-                <a href="./hostelAccomodation.html"><li class="list-group-item ">Hostel Accomodation</li></a>
+            <!--     <a href="./hostelAccomodation.html"><li class="list-group-item ">Hostel Accomodation</li></a>
                 -->
                 <a href="./contact-us.html">
                   <li class="list-group-item ">Contact Us</li>
@@ -175,33 +175,36 @@
     <div class="row">
       <div id="scroll-about" class="list-group col-md-2 col-lg-2" data-aos="slide-right" data-aos-easing="ease-in-sine"
       data-aos-duration="300">
+        <div class="list-group-container">
         <a class="list-group-item list-group-item-action" href="#about">About Us</a>
         <a class="list-group-item list-group-item-action" href="#list-item-1">History</a>
         <a class="list-group-item list-group-item-action" href="#list-item-2">School Anthem</a>
         <a class="list-group-item list-group-item-action" href="./contact-us.html">Contact Us</a>
         
+        </div>
       </div>
       <div data-spy="scroll" data-target="#scroll-about" class="scrollspy-example  col-md-10 col-lg-7" >
         <h4 id="about" ></h4>
-        <i class="fas fa-graduation-cap"></i><span class="head1" data-aos="zoom-in" data-aos-delay="300" data-aos-easing="ease-in-sine"
+        <i class="fas fa-school"></i><span class="head1 font1" data-aos="zoom-in" data-aos-delay="300" data-aos-easing="ease-in-sine"
         data-aos-duration="300">TRANSATLANTIC INTERNATIONAL
           SCHOOLS</span>
 
 
-        <p data-aos="slide-down" data-aos-easing="ease-in-sine"
-        data-aos-duration="300">Transatlantic International Schools is a Co-educational Montessori Nursery , Primary School and an
+        <p data-aos="zoom-in" data-aos-easing="ease-in-sine"
+        data-aos-duration="300" data-aos-delay="100">Transatlantic International Schools is a Co-educational Montessori Nursery , Primary School and an
           international college with a good blend of Nigerian and British curriculum. We are situated in the heart of
           Sagamu City.
           We are committed to excellence in academic pursuits and leadership skill development in our pupils/students.
           Our teachers are qualified and well trained to meet the challenges of different learners in an environment
           that is conducive for learning
         </p>
+        
         <h4 id="list-item-1"></h4>
         <br>
-        <i class="fas fa-graduation-cap"></i><span class="head1">HISTORICAL BACKGROUND</span>
+        <i class="fas fa-history"></i><span class="head1 font1">HISTORICAL BACKGROUND</span>
 
-        <p data-aos="slide-down" data-aos-easing="ease-in-sine"
-        data-aos-duration="300">
+        <p data-aos="zoom-out" data-aos-easing="ease-in-sine"
+        data-aos-duration="300" data-aos-delay="200">
           Transatlantic Nursery and Primary School was established in 2016 and commenced academic activities in
           September of the same year.
           The school was established out of the vision of the proponents to provide a world class academic learning in
@@ -211,8 +214,8 @@
           From a humble beginning in September 2016 with less than 50 pupils, Transatlantic International Nursery and
           Primary School has transformed to a school of choice in the country and we have grown to a population of more
           than 250 pupils.</p>
-          <p data-aos="slide-down" data-aos-easing="ease-in-sine"
-          data-aos-duration="300">
+          <p data-aos="zoom-out" data-aos-easing="ease-in-sine"
+          data-aos-duration="300" data-aos-delay="100">
           We have stayed true to our motto: Learning, Character and Leadership. Our academic prowess has been highly
           acknowledged by the humble achievements we have made in early childhood education, Nursery and Primary
           Education as attested to by our patrons. Our pupils have moved on to secondary schools both at home and
@@ -223,7 +226,7 @@
           of 26 teachers and there are 20 non-academic staff comprising of admin, care givers and janitors.
           Administratively the school is divided into two sections; Nursery and Primary and each section is headed by an
           academic supervisor. </p>
-          <p data-aos="slide-down" data-aos-easing="ease-in-sine"
+          <p data-aos="zoom-out" data-aos-easing="ease-in-sine"
           data-aos-duration="300">
           We also emphasize professional development for our teachers to be able to meet the challenges of 21st century,
           early childhood and elementary education. Training courses in areas of Montessori Method of teaching, Jolly
@@ -232,20 +235,22 @@
         </p>
 
         <h4 id="list-item-2" class="mt-md-3"></h4>
-        <span class="head1" data-aos="slide-down" data-aos-easing="ease-in-sine"
+        <i class="fas fa-music"></i><span class="head1 font1" data-aos="zoom-in" data-aos-easing="ease-in-sine"
         data-aos-duration="300">SCHOOL ANTHEM</span>
-        <p>Arise and shine,</p>
-        <p>Transatlantic International School,</p>
-        <p>A place of joy that molds our future,</p>
-        <p>As a joy of many generations.</p>
         
-        <p>Oh we celebrate our great school,</p>
-        <p>Yes we embrace our core values </p>
-        <p>Godliness, excellence, creativity,</p>
-        <p>Moral, character and leadership.</p>
-        <p>Keep moving higher, moving on,</p>
-        <p>Keep moving higher, T.I.S</p>
-        <p>The joy of many generations.</p>
+          <p>Arise and shine, Transatlantic International School.</p>
+          <p>A place of joy that molds our future,</p>
+          <p>As a joy of many generations.</p>
+          
+          <p>Oh we celebrate our great school,</p>
+          <p>Yes we embrace our core values </p>
+          <p>Godliness, excellence, creativity,</p>
+          <p>Moral, character and leadership.</p>
+          <p>Keep moving higher, moving on,</p>
+          <p>Keep moving higher, T.I.S</p>
+          <p>The joy of many generations.</p> 
+      
+      
 
         
 
@@ -314,119 +319,167 @@
 
   </div>
 <!-- Footer -->
-<footer class="page-footer font-small orange-red" data-aos="slide-down" data-aos-easing="ease-in-sine"
-data-aos-duration="300">
+  <!-- Footer -->
+  <footer class="page-footer font-small orange-red">
+  
 
+
+<br>
   <!-- Footer Elements -->
-  <div class="container-fluid px-4 py-3">
+  <div class="container px-4 footer">
 
     <!-- Grid row-->
     <div class="row">
 
+
       <!-- Grid column -->
       <!--Left Footer-->
-      <div class="col-md-6 left-footer">
+      <div class="col-md-6 left-footer px-5 py-3 ">
+        <h1 class="white-font">Contact Us:</h1>
 
-        <button id="footer-button" class="phone-button1">
-          Contact Us:</button>
-        <p></p>
         <label class="flabel" for="address"><strong>Address:</strong></label>
-        <button class="phone-button mb-4">114 , Hospital Road, Aiyegbami, Sagamu, Ogun State.</button>
-        <br>
-        <label class="flabel" for="Phone"><strong>Phone:</strong></label>
-        <a href="tel:+2348067023999"><button class="phone-button">+2348067023999</button></a>
-        <br>
-        <br>
-        <div class="footer-tel"><a href="tel:+2348037190719"><button class="phone-button">+2348037190719</button></a>
-        </div>
-        <br>
-        <div class="footer-tel"><a href="tel:+2348023733775"><button class="phone-button">+2348023733775</button></a>
-        </div>
+        <p>114 , Hospital Road, Aiyegbami, Sagamu, Ogun State, Nigeria.</p>
 
+        <label class="flabel" for="Phone"><strong>Phone:</strong></label>
+        <br>
+        <div class="phone-number white-font">+2348067023999 <a href="tel:+2348067023999">
+            <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+          </a></div>
+        <br>
+        <div class="phone-number white-font">+2348037190719 <a href="tel:+2348037190719">
+            <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+          </a></div>
+        <br>
+        <div class="phone-number white-font">+2348023733775 <a href="tel:+2348023733775">
+            <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+          </a></div>
         <br>
         <label class="flabel" for="email"><strong>Email:</strong></label>
-        <button class="phone-button">transatlantic.edu.ng@gmail.com</button>
+        <br>
+        <div class="phone-number white-font">transatlantic.edu.ng@gmail.com<a href="transatlantic.edu.ng@gmail.com">
+          <i class="far fa-envelope"></i></a></div>
 
 
-
+        
       </div>
+
+
       <!-- Right Footer-->
-      <div class="col-md-6 py-1 right-footer">
-        <div class="row">
-          <div class="col-sm-12">
-            <button id="footer-button" class="phone-button1">
-              Follow us on Social Media</button>
-          </div> 
-          
-          <div class="col-sm-12 mb-1">
-            <p></p>
-            <!-- Facebook -->
-            <label class="flabel" for="Phone"><strong>Facebook: </strong> </label>
-            <a href="https://www.facebook.com/transatlantic.tissagamu.5" target="_blank" class="fb-ic"><button
-                class="phone-button"><i class="fab fa-facebook-f fa-sm white-text   fa-2x"> </i></button></a>
+      <div class="col-md-6 px-5 py-3 right-footer">
+        
+        <div class="social-media">
+            <h1 class="white-font">Social Media</h1>
+          <!-- Facebook -->
+
+          <span>
+            <a href="https://www.facebook.com/transatlantic.tissagamu.5" target="_blank" class="fb-ic">
+              <i  class="fab fa-facebook-square"></i></a>
             </a>
-            <br>
-            <!-- Twitter -->
-            <label class="flabel" for="Phone"><strong>Twitter: </strong> </label>
+          </span>
+
+          <!-- Twitter -->
+          <span>
             <a href="https://twitter.com/TISSagamu?fbclid=IwAR2NcwVfiti1mdEPLuRrrgazNA62UHzjVBWa6Z8izoxHnrkAF1EKNpi2HZA"
               target="_blank" class="tw-ic">
-              <button class="phone-button"><i class="fab fa-twitter fa-sm white-text   fa-2x"> </i></button>
-
+              <i class="fab fa-twitter-square  white-text"></i>
             </a>
-            <br>
-            <!--Instagram-->
-            <label class="flabel" for="Phone"><strong>Instagram: </strong> </label>
+          </span>
+
+          <!--Instagram-->
+          <span>
             <a href="https://www.instagram.com/tis_sagamu/" target="_blank" class="ins-ic">
-              <button class="phone-button"> <i class="fab fa-instagram fa-sm white-text  fa-2x"> </i></button>
+              <i class="fab fa-instagram fa-sm white-text  fa-2x"> </i>
             </a>
-            <br>
-            <br>
-            <div>
-              <a href="./contact-us.html"><button class="phone-button"> Click here to message us , visit us or make enquiries</button></a>
+          </span>
+          <div>
+            <a href="./contact-us.html" class="white-font"> Click here to message us , visit us or make
+              enquiries</a>
 
+          </div>
+          <div><!-- hitwebcounter Code START -->
+            <label class="flabel" for="email"><strong>visitors:</strong></label>
+<a href="#" target="#">
+<img src="https://hitwebcounter.com/counter/counter.php?page=7702447&style=0006&nbdigits=5&type=page&initCount=25000" title="Total Website Hits" Alt="Web Hits"   border="0" /></a></div>
+          </div>
+          
+        </div>
+        <div id="whatsapp">
+  
+    
+          <!-- Trigger the modal with a button -->
+          <button type="button" class="btn" data-toggle="modal" data-target="#myModal" style="color: white;">Meet us on Whatsapp <i class="fab fa-whatsapp"></i></button>
+        
+          <!-- Modal -->
+          <div class="modal fade" id="myModal" role="dialog">
+            <div class="modal-dialog ">
+            
+              <!-- Modal content-->
+              <div class="modal-content">
+                <h4 class="modal-title mx-auto py-2 "></h4>
+                <div class="modal-header px-5"> 
+                  <button type="button" class="close" data-dismiss="modal"><strong style="color: red;">&times;</strong></button>
+                  
+                </div>
+                <div class="modal-body orange-red ">
+                 <h5>Click to chat with:</h5>
+                 <br>
+                 <a href="https://wa.link/lgk31p" target="_blank"><i class="fab fa-whatsapp"></i> Proprietor</a> 
+                 <br>
+                   <a href="https://wa.link/8iye51" target="_blank"><i class="fab fa-whatsapp"></i> Head Mistress</a> 
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+              </div>
+              
             </div>
           </div>
-        </div>
-
-      </div>
-      <!-- Grid column -->
-
+          
+        </div> 
+      </div> 
     </div>
     <!-- Grid row-->
-
   </div>
+     
+
+  
+  <br>
+
+</div>
   <!-- Footer Elements -->
-  <div class="footer-div">
+  <div class="footer-tile">
     <!-- Copyright -->
-    <div class="footer-copyright text-center py-2">© 2020
-      <button class="phone-button1"><a href="http://transatlantic-hall.com"> Transatlantic International
-          Schools</a></button>
+    <div class="footer-copyright text-center py-2 px-3">© 2020
+      <a href="http://transatlantic-hall.com" class="white-font"> Transatlantic International
+        Schools</a>
 
     </div>
     <!-- Copyright -->
+
 
     <!-- developer info -->
-    <div class="footer-copyright text-center py-1"> Developed by:
-      <button class="phone-button1"><a href="tel:+2348161314411"> Huptions-web</a></button>
+    <div class="footer-copyright text-center py-2 px-5"> Developed by:
+      <span></span> <a href="tel:+2348161314411" class="white-font">Huptions-web</a>
 
     </div>
+    <!-- developer info -->
+
   </div>
-  <!-- Cdeveloper info -->
 
+
+  
 </footer>
-<!-- Footer -->
-
-  <!--scroll spy-->
-  <script>$('body').scrollspy({ target: '#scroll-about', offset: 500 })</script>
+  <!--End of Footer -->
+  <!--Script to make bootstrap modal work with AOS-->
   <script>
-    $("body").attr({
-      "data-spy": "scroll",
-      "data-target": "#scroll-about"
-    }).scrollspy({
-      offset: 500
-    });
+    $('#myModal').on("shown.bs.modal", function() {
+  AOS.init({disable:true});
+  });
+  
+  $('#myModal').on("hidden.bs.modal", function() {
+  AOS.init({disable:false});
+  });
   </script>
-
 
   <!---Hamburger menu-->
   <script src="./menu.js"></script>

@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIS</title>
+  <!-------FONT AWESOME----------->
+  <link rel="stylesheet" href="./css/all.css">
+  <link rel="stylesheet" href="./webfonts/fa-brands-400.svg">
+  <!-- <script src="https://kit.fontawesome.com/3b7f70a446.js" crossorigin="anonymous"></script> -->
+  <!---------FAVICON---------->
+  <link rel="shortcut icon" type="image/jpg" href="./images/School-Logo1.png">
+  <!-- jQuery library -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <!-- Latest compiled and minified CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+
+  <!-- Popper JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+ <!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+  <!--QUICK TELLER SCRIPT-->
+   <script type="text/javascript" src="https://qa.interswitchng.com/collections/public/javascripts/inline-checkout.js"></script>
+<!--data-aos-sanimation-->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<!--------Main css-------->
+<link rel="stylesheet" href="style.css">
+<!---------Hamburger Menu ---------->
+<link rel="stylesheet" href="./menu.css">
+<!---------QUICKTELLER STYLE ---------->
+<link rel="stylesheet" href="./quickteller.css">
+<!---------google fonts--------->
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&family=Ubuntu:wght@300&display=swap');
+  </style>
+<!-------Animate.css
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.min.css"/>  -->
+<style>
+    @font-face {
+      font-family: "cera_pro_regular";
+      src: url("../../assets/fonts/cerapro/cerapro-regular-webfont.woff2") format("woff2"),
+        url("../../assets/fonts/cerapro/cerapro-regular-webfont.woff") format("woff");
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: "cera_pro_medium";
+      src: url("../../assets/fonts/cerapro/cerapro-medium-webfont.woff2") format("woff2"),
+        url("../../assets/fonts/cerapro/cerapro-medium-webfont.woff") format("woff");
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "cera_pro_regular", sans-serif;
+      background-color: #f7fafc;
+      padding: 0px;
+      margin: 0;
+    }
+
+    .test-mode-banner {
+      width: 100%;
+      height: 10px;
+      background-color: #fadf9c;
+    }
+
+    .root-container {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: center;
+      margin-top: 10%;
+    }
+
+    .title-container {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      margin-bottom: 45px;
+      flex-wrap: wrap;
+    }
+
+    .title-container .title {
+      font-family: "cera_pro_medium", sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      color: #252b33;
+      margin-left: 10px;
+    }
+
+    .title-container .test-badge {
+      /* width: 77px; */
+      height: 20px;
+      border-radius: 4px;
+      background-color: rgba(253, 204, 93, 0.6);
+      padding: 2px 10px;
+      font-size: 12px;
+      color: #5f4504;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 18px;
+    }
+
+    .title-container img,
+    .title-container svg {
+      width: 40px;
+      height: 40px;
+      border-radius: 4px;
+    }
+
+    .link-name {
+      font-family: "cera_pro_medium", sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #252b33;
+      margin-bottom: 10px;
+    }
+
+    .link-description {
+      font-family: "cera_pro_regular", sans-serif;
+      font-size: 16px;
+      color: #676b71;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .link-amount {
+      font-family: "cera_pro_regular", sans-serif;
+      font-size: 30px;
+      font-weight: bold;
+      color: #252b33;
+      margin-top: 30px;
+    }
+
+    .link-image-container {
+      display: inline-block;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-top: 40px;
+      box-shadow: 0 15px 15px 0 rgba(0, 0, 0, 0.05);
+      font-size: 0px;
+      display: inline-block;
+    }
+
+    .link-image-container img {
+      max-height: 200px;
+      max-width: 400px;
+    }
+
+    .details-container .footer-tag-container {
+      vertical-align: middle;
+      margin-top: 40px;
+    }
+
+    .footer-tag-container.mobile {
+      display: none;
+    }
+
+    .footer-tag-container .text {
+      display: inline-block;
+      vertical-align: middle;
+      color: #9c9c9c;
+      font-size: 12px;
+      font-family: "cera_pro_regular", sans-serif;
+    }
+
+    .footer-tag-container a {
+      text-decoration: none;
+      display: inline-block;
+      vertical-align: middle;
+      margin-left: 3px;
+    }
+
+    .footer-tag-container a img {
+      height: 22px;
+    }
+
+    .form-container {
+      width: 450px;
+      border-radius: 4px;
+      box-shadow: 0 20px 15px 0 rgba(0, 0, 0, 0.03);
+      background-color: #ffffff;
+      padding: 40px;
+      box-sizing: border-box;
+      margin-left: 100px;
+    }
+
+    .form-container .form-entry-group {
+      display: flex;
+      flex-direction: row;
+    }
+
+    .form-container .form-entry-group .form-entry {
+      margin-right: 10px;
+    }
+
+    .form-container .form-entry-group .form-entry:last-child {
+      margin-right: 0px;
+    }
+
+    .form-container .form-entry {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .form-container .form-entry label {
+      font-family: "cera_pro_medium", sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+      color: #003c58;
+      margin-bottom: 10px;
+    }
+
+    .form-container .form-entry .form-input {
+      height: 40px;
+      box-sizing: border-box;
+      border-radius: 4px;
+      border: solid 1px #e6e6e6;
+      background-color: #ffffff;
+      padding-left: 10px;
+      padding-right: 10px;
+      font-family: "cera_pro_regular", sans-serif;
+    }
+
+    .form-container .amount-control {
+      font-size: 0px;
+    }
+
+    .form-container .amount-control select {
+      width: 100px;
+    }
+
+    .form-container .amount-control input {
+      width: calc(100% - 110px);
+      margin-left: 10px;
+    }
+
+    input[type="submit"] {
+      font-family: "cera_pro_regular", sans-serif;
+      width: 100%;
+      height: 45px;
+      border-radius: 4px;
+      background-color: #009fe4;
+      border: none;
+      outline: none;
+      font-size: 15px;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .terms-container {
+      padding: 30px 0px;
+    }
+
+    .terms-section {
+      display: flex;
+      align-items: flex-start;
+      margin-top: 10px;
+    }
+
+    .terms-container .terms {
+      color: #676b71;
+      font-size: 14px;
+      margin: 0;
+      line-height: 20px;
+    }
+
+    .container {
+      display: block;
+      position: relative;
+      padding-left: 35px;
+      margin-bottom: 12px;
+      cursor: pointer;
+      font-size: 22px;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    /* Hide the browser's default checkbox */
+    .container input {
+      position: absolute;
+      opacity: 0;
+      cursor: pointer;
+      height: 0;
+      width: 0;
+    }
+
+    /* Create a custom checkbox */
+    .checkmark {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 20px;
+      width: 20px;
+      /* background-color: #eee; */
+      border-radius: 4px;
+      /* border: solid 1px rgba(18, 18, 18, 0.11); */
+      border: solid 2px #5d7079;
+      background-color: #ffffff;
+    }
+
+    /* On mouse-over, add a grey background color */
+    .container:hover input~.checkmark {
+      background-color: #ccc;
+    }
+
+    /* When the checkbox is checked, add a blue background */
+    .container input:checked~.checkmark {
+      background-color: #009fe4;
+      border-color: #009fe4;
+    }
+
+    /* Create the checkmark/indicator (hidden when not checked) */
+    .checkmark:after {
+      content: "";
+      position: absolute;
+      display: none;
+    }
+
+    /* Show the checkmark when checked */
+    .container input:checked~.checkmark:after {
+      display: block;
+    }
+
+    /* Style the checkmark/indicator */
+    .container .checkmark:after {
+      left: 5px;
+      top: 1px;
+      width: 4px;
+      height: 10px;
+      border: solid white;
+      border-top-width: medium;
+      border-right-width: medium;
+      border-bottom-width: medium;
+      border-left-width: medium;
+      border-top-width: medium;
+      border-right-width: medium;
+      border-bottom-width: medium;
+      border-left-width: medium;
+      border-width: 0 2px 2px 0;
+      -webkit-transform: rotate(45deg);
+      -ms-transform: rotate(45deg);
+      transform: rotate(45deg);
+    }
+
+    /* =========== new content ============= */
+
+
+    /* =========================================== */
+    /* MEDIA QUERIES */
+    /* =========================================== */
+    @media only screen and (min-width: 320px) and (max-width: 479px) {
+      .root-container {
+        flex-wrap: wrap;
+        padding: 20px;
+      }
+
+      .root-container .details-container,
+      .root-container .form-container {
+        width: 100%;
+      }
+
+      .root-container .form-container {
+        margin: 0;
+        margin-top: 43px;
+        padding: 20px;
+      }
+
+      .details-container .footer-tag-container {
+        display: none;
+      }
+
+      .footer-tag-container.mobile {
+        display: initial;
+        margin-top: 26px;
+      }
+
+      .form-container .form-entry-group {
+        flex-wrap: wrap;
+      }
+
+      .form-container .form-entry-group .form-entry {
+        margin-right: 0;
+        flex: 100%;
+      }
+
+      .form-container .amount-control {
+        display: flex;
+      }
+
+      .form-container .amount-control select {
+        width: auto;
+      }
+
+      .form-container .amount-control input {
+        flex: 1;
+      }
+
+      .link-image-container {
+        display: flex;
+        justify-content: center;
+      }
+
+      .link-image-container img {
+        max-width: 100%;
+      }
+
+      .link-amount {
+        font-size: 20px;
+        text-align: center;
+      }
+
+      .link-name {
+        font-size: 12.8px;
+        text-align: center;
+      }
+
+      .link-description {
+        font-size: 11.2px;
+        text-align: center;
+      }
+
+      .title-container .title {
+        font-size: 14.4px;
+      }
+
+      .title-container img,
+      .title-container svg {
+        width: 29px;
+        height: 29px;
+      }
+
+      .title-container {
+        justify-content: center;
+      }
+
+      input[type="submit"] {
+        font-size: 12px;
+      }
+
+      .title-container>* {
+        margin-top: 5px;
+      }
+    }
+  </style>
+
+</head>
+
+<body class="font2">
+
+
+  <!----------image slider------------>
+  <div id="carouselExampleSlidesOnly" class="carousel slide carousel-fade" data-interval="2000" data-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class="d-block w-100" src="./images/schfront.jpg">
+        <div >
+          <div class="header-flex " >
+            <div id="overlay-item-1" data-aos="zoom-in" data-aos-easing="ease-in-sine"   data-aos-delay="300">
+              <img src="./images/School-Logo1.png" alt="">
+            </div>
+      
+            <div id="overlay-item-2" data-aos="zoom-out" data-aos-easing="ease-in-back"   data-aos-delay="600">
+              <div id="head-span"><span>Welcome to</span></div>
+              <br>
+              
+              <div>
+                <h1>Transatlantic International Schools</h1>
+              </div>
+              <div><span>. . . knowledge , skill and leadership</span></div>
+              <div><span>TIS is committed to excellence in academic pursuit and leadership skills.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-overlay"></div>
+      </div>
+
+      <div class="carousel-item">
+        <img class="d-block w-100" src="./images/class4.jpg">
+        <div >
+          <div class="header-flex " >
+            <div id="overlay-item-1" data-aos="zoom-in" data-aos-easing="ease-in-out"  data-aos-delay="300">
+              <img src="./images/School-Logo1.png" alt="">
+            </div>
+      
+            <div id="overlay-item-2" data-aos="zoom-out" data-aos-easing="ease-in-sine"  data-aos-delay="600">
+              <div id="head-span"><span>Welcome to</span></div>
+              <br>
+              
+              <div>
+                <h1>Transatlantic International Schools</h1>
+              </div>
+              <div><span>We nurture the individual talent and ability of our students</span></div>
+              <div><span>through rigorous standard based academic instructions.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-overlay"></div>
+      </div>
+
+      <div class="carousel-item">
+        <img class="d-block w-100" src="./images/tis-children.jpg">
+        <div >
+          <div class="header-flex " >
+            <div id="overlay-item-1" data-aos="zoom-in" data-aos-easing="ease-in-sine"  data-aos-delay="300">
+              <img src="./images/School-Logo1.png" alt="">
+            </div>
+            <div id="overlay-item-2" data-aos="zoom-out" data-aos-easing="ease-in-sine"  data-aos-delay="600">
+              <div id="head-span"><span>Welcome to</span></div>
+              <br>  
+              <div>
+                <h1>Transatlantic International Schools</h1>
+              </div>
+              <div><span>A good blend of Nigerian and British curriculum</span></div>
+              <div><span>continuosly places our students and pupils on high pedestal</span></div>
+              <div><span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-overlay"></div>
+      </div>
+
+      <div class="carousel-item">
+        <img class="d-block w-100" src="./images/football.jpg">
+        <div >
+          <div class="header-flex " >
+            <div id="overlay-item-1" data-aos="zoom-in" data-aos-easing="ease-in-sine"  data-aos-delay="300">
+              <img src="./images/School-Logo1.png" alt="">
+            </div>
+            <div id="overlay-item-2" data-aos="fade-in" data-aos-easing="ease-in-sine"  data-aos-delay="600" >
+              <div id="head-span"><span>Welcome to</span></div>
+              <br>
+              
+              <div>
+                <h1>Transatlantic International Schools</h1>
+              </div>
+              <div><span>Our teachers are qualified and well trained to meet the challenges  </span></div>
+              <div><span>of different learners in an environment that is conducive for learning.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-overlay"></div>
+      </div>
+
+      <div class="carousel-item">
+        <img class="d-block w-100" src="./images/swimming pool.jpg">
+        <div >
+          <div class="header-flex " >
+            <div id="overlay-item-1" data-aos="zoom-in" data-aos-easing="ease-in-sine" data-aos-duration="300" data-aos-delay="300" >
+              <img src="./images/School-Logo1.png" alt="">
+            </div>
+            <div id="overlay-item-2" data-aos="zoom-in" data-aos-easing="ease-in-sine" data-aos-duration="300" data-aos-delay="600">
+              <div id="head-span"><span>Welcome to</span></div>
+              <br>
+              <div>
+                <h1>Transatlantic International Schools</h1>
+              </div>
+              <div><span>We have deployed systems to cater for the new normal in education</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-overlay"></div>
+      </div>
+
+      
+    </div>
+  </div>
+  
+
+
+
+  <!--------Navigation-------------->
+  <div class=" sticky-top" data-aos="zoom-in" data-aos-once ="true" data-aos-easing="ease-in-sine" data-aos-anchor=".overlay" data-aos-duration="300" >
+    <nav id="nav-bar" class="navbar navbar-expand-lg orange-red">
+      <a class="navbar-brand " href="./index.html"><img src="./images/School-Logo1.png" alt=""></a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto ">
+          <li class="nav-item ">
+            
+            <a class="nav-link active" href="./index.html" >Home <span
+                class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./admission.html">Admission</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./portal.html">E-Portal</a>
+          </li> 
+          <li class="nav-item">
+            <a class="nav-link " href="./gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="./newsAndEvents.html">News &amp; Events</a>
+          </li>
+          <!--<li class="nav-item">
+            <a class="nav-link " href="./hostelAccomodation.html">Hostel Accomodation</a>
+          </li>--> 
+          <li class="nav-item">
+            <a class="nav-link" href="./contact-us.html">Contact us</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="row d-md-block d-lg-none d-sm-block ">
+      <div class="col-md-12 col-lg-12 col-sm-12  px-3 " id="highlight">
+
+        <div class="menu" data-toggle="collapse" data-target="#collapsibleNavbar">
+          <div class="menuBurger">
+          </div>
+        </div>
+
+        <div class="row font1">
+          <div class="col">
+            <div class="collapse navbar-collapse position-absolute" id="collapsibleNavbar">
+              <ul class="list-group respon-burger">
+                <a href="./index.html" style="border-bottom: darkblue solid 2px;">
+                  <li class="list-group-item active">Home</li>
+                </a>
+                <a href="./about.html">
+                  <li class="list-group-item ">About</li>
+                </a>
+                <a href="./admission.html">
+                  <li class="list-group-item ">Admission</li>
+                </a>
+                <a href="./portal.html">
+                  <li class="list-group-item ">E-Portal</li>
+                </a>
+                
+                <a href="./gallery.html">
+                  <li class="list-group-item ">Gallery </li>
+                </a>
+                <a href="./newsAndEvents.html">
+                  <li class="list-group-item ">News &amp; Events</li>
+                </a>
+               <!-- <a href="./hostelAccomodation.html">
+                  <li class="list-group-item ">Hostel Accomodation</li>
+                </a>-->
+                <a href="./contact-us.html">
+                  <li class="list-group-item ">Contact Us</li>
+                </a>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  </div>
+ 
+  <div>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veritatis praesentium eius eveniet?
+    <iframe src="https://business.quickteller.com/link/pay/TransatzmFeK" class="px-2" height="600px" width="900px" style="border:none;" frameborder="0">
+    
+    </iframe>
+    lorem13
+  </div>
+  
+ 
+
+  <!-- Footer -->
+  <footer class="page-footer font-small orange-red" >
+  
+
+
+<br>
+  <!-- Footer Elements -->
+  <div class="container px-4 footer">
+
+    <!-- Grid row-->
+    <div class="row">
+
+
+      <!-- Grid column -->
+      <!--Left Footer-->
+      <div class="col-md-6 left-footer px-5 py-3 ">
+        <h1 class="white-font">Contact Us:</h1>
+
+        <label class="flabel" for="address"><strong>Address:</strong></label>
+        <p>113 , Hospital Road, Aiyegbami, Sagamu, Ogun State, Nigeria.</p>
+
+        <label class="flabel" for="Phone"><strong>Phone:</strong></label>
+        <br>
+        <div class="phone-number white-font">+2348067023999 <a href="tel:+2348067023999">
+            <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+          </a></div>
+        <br>
+        <div class="phone-number white-font">+2348037199719 <a href="tel:+2348037190719">
+            <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+          </a></div>
+        <br>
+        <div class="phone-number white-font">+2348023733775 <a href="tel:+2348023733775">
+            <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+          </a></div>
+        <br>
+        <label class="flabel" for="email"><strong>Email:</strong></label>
+        <br>
+        <div class="phone-number white-font">info@transatlantic-hall.com
+          <i class="far fa-envelope"></i></div>
+
+
+        
+      </div>
+
+
+      <!-- Right Footer-->
+      <div class="col-md-6 px-5 py-3 right-footer">
+        
+        <div class="social-media">
+            <h1 class="white-font">Social Media</h1>
+          <!-- Facebook -->
+
+          <span>
+            <a href="https://www.facebook.com/transatlantic.tissagamu.5" target="_blank" class="fb-ic">
+              <i  class="fab fa-facebook-square"></i></a>
+            </a>
+          </span>
+
+          <!-- Twitter -->
+          <span>
+            <a href="https://twitter.com/TISSagamu?fbclid=IwAR2NcwVfiti1mdEPLuRrrgazNA62UHzjVBWa6Z8izoxHnrkAF1EKNpi2HZA"
+              target="_blank" class="tw-ic">
+              <i class="fab fa-twitter-square  white-text"></i>
+            </a>
+          </span>
+
+          <!--Instagram-->
+          <span>
+            <a href="https://www.instagram.com/tis_sagamu/" target="_blank" class="ins-ic">
+              <i class="fab fa-instagram fa-sm white-text  fa-2x"> </i>
+            </a>
+          </span>
+          <div>
+            <a href="./contact-us.html" class="white-font"> Click here to message us , visit us or make
+              enquiries</a>
+
+          </div>
+          <div><!-- hitwebcounter Code START -->
+            <label class="flabel" for="email"><strong>visitors:</strong></label>
+<a href="#" target="#">
+<img src="https://hitwebcounter.com/counter/counter.php?page=7702447&style=0006&nbdigits=5&type=page&initCount=25000" title="Total Website Hits" Alt="Web Hits"   border="0" /></a></div>
+          </div>
+          
+        </div>
+        <div id="whatsapp">
+  
+    
+          <!-- Trigger the modal with a button -->
+          <button type="button" class="btn" data-toggle="modal" data-target="#myModal" style="color: white;">Meet us on Whatsapp <i class="fab fa-whatsapp"></i></button>
+        
+          <!-- Modal -->
+          <div class="modal fade" id="myModal" role="dialog">
+            <div class="modal-dialog ">
+            
+              <!-- Modal content-->
+              <div class="modal-content">
+                <h4 class="modal-title mx-auto py-2 "></h4>
+                <div class="modal-header px-5"> 
+                  <button type="button" class="close" data-dismiss="modal"><strong style="color: red;">&times;</strong></button>
+                  
+                </div>
+                <div class="modal-body orange-red ">
+                 <h5>Click to chat with:</h5>
+                 <br>
+                 <a href="https://wa.link/lgk31p" target="_blank"><i class="fab fa-whatsapp"></i> Proprietor</a> 
+                 <br>
+                   <a href="https://wa.link/8iye51" target="_blank"><i class="fab fa-whatsapp"></i> Head Mistress</a>  
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+          
+        </div> 
+      </div> 
+    </div>
+    <!-- Grid row-->
+  </div>
+     
+
+  
+  <br>
+
+</div>
+  <!-- Footer Elements -->
+  <div class="footer-tile">
+    <!-- Copyright -->
+    <div class="footer-copyright text-center py-2 px-3">© 2020
+      <a href="http://transatlantic-hall.com" class="white-font"> Transatlantic International
+        Schools</a>
+
+    </div>
+    <!-- Copyright -->
+
+
+    <!-- developer info -->
+    <div class="footer-copyright text-center py-2 px-5"> Developed by:
+      <span></span> <a href="tel:+2348161314411" class="white-font">Huptions-web</a>
+
+    </div>
+    <!-- developer info -->
+
+  </div>
+
+
+  
+</footer>
+  <!--End of Footer -->
+
+  <!--Script to make bootstrap modal work with AOS-->
+  <script>
+    $('#myModal').on("shown.bs.modal", function() {
+  AOS.init({disable:true});
+  });
+  
+  $('#myModal').on("hidden.bs.modal", function() {
+  AOS.init({disable:false});
+  });
+  </script>
+
+  <!--START QUICKTELLER SCRIPT-->
+
+
+   
+
+  <!--END QUICKTELLER SCRIPT-->
+
+
+   <!--DATA-AOS-ANIMATION-->
+ <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+ <script>
+   AOS.init();
+ </script>
+ <!--Hamburger Menu-->
+  <script src="./menu.js"></script>
+  
+</body>
+
+</html>

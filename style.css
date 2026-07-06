@@ -5,24 +5,35 @@
   margin: 0;
   padding: 0;
 }
+body{
+  font-family: 'Roboto', sans-serif; 
+}
+
 
 h1 , h2 , h3,h4,h5,h6 {
   font-family: 'Ubuntu', sans-serif;
 }
 .head1{
-  font-family: 'Ubuntu', sans-serif;
   font-weight: bolder;
   font-size: 1.5rem;
   color: blue;
 }
 
+.font1{
+  font-family: 'Ubuntu', sans-serif;
+}
+.font2{
+  font-family: 'Roboto', sans-serif;
+}
+.font3{
+  font-family: 'Montez', cursive;
+}
 
 p {
   font-family: 'Roboto', sans-serif;
   font-size: 1.2rem;
   text-align: justify;
-  
-  color: rgba(88, 88, 88, 0.9999);
+  color: rgba(88, 88, 88, 0.9);
 }
 
 
@@ -78,10 +89,12 @@ p {
     position: relative;
     top: 80px;
     left: 50px;
+    padding: .5rem;
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
     color: white;
+    border-radius: .9rem;
   }
   #head-span{
     font-size: 20px;
@@ -134,24 +147,34 @@ p {
   padding: 0px;
   margin: 0px;
 }
+.list-group-container{
+  border: 2px solid blue;
+}
 .list-group-item {
   color: white;
   position: relative;
   display: block;
-  padding: .75rem 1.25rem;
+  padding: .75rem;
+  margin-right: 0px !important;
   margin-bottom: 0px !important;
   background: orangered;
-  border: none !important;
+  border: .1rem white solid;
   
 }
-.list-group-item.active {
-  z-index: 2;
-  color: darkblue;
-  background-color: orangered;
-  border-color: orangered;
+a.list-group-item.list-group-item-action.active{
+  background: white;
+  color: orangered;
 }
-
-
+.list-group-item:hover {
+  color: orangered;
+  position: relative;
+  display: block;
+  padding: .75rem 1.25rem;
+  margin-bottom: 0px !important;
+  background: white;
+  border: .1rem white solid;
+  
+}
 
 .respon-burger{position: absolute;
   display: flex;
@@ -214,10 +237,27 @@ background: darkblue;
     text-align: justify;
     
   }
- 
-  .scrollspy-example {
-    
-    }
+  /*CHANGE COLOUR OF BULLET*/
+  ul {
+    list-style: none;
+  }
+  .bullet ul li p::before {
+    content: "\f00c";
+    font-family: 'Font Awesome 5 Free';
+    margin-right: 1rem;
+    color: orangered;
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em;
+  }
+  /*BLINK-TAG FOR NEWS AND EVENT*/
+  #blink{
+    font-size: 20px;
+    font-weight: bold;
+    color: #2d38be;
+    transition: 0.5s;
+}
 
     /* PORTAL SECTION*/
     .portal-background{
@@ -247,13 +287,8 @@ background: darkblue;
   #portal-button > a {
     font-size: 0.9em;
   }
-   #footer-button{
-     color: white;
-     margin-left: 80px;
-     padding: 10px 30px;
-     border-radius: 20px;
-   }
-   .footer-div{
+   
+   .footer-tile{
      display: flex;
      justify-content: space-between;
      background: rgb(75, 17, 17);
@@ -264,6 +299,7 @@ background: darkblue;
   }
    .flabel{
      width: 80px;
+     color: yellow;
    }
    .footer-tel{
       margin-left: 80px;
@@ -273,56 +309,29 @@ background: darkblue;
    }
   
   
-   .phone-button{
-     color: white;
-     padding: 5px 10px;
-     background: brown;
-     border-radius: 20px;
-     font-size: 15px;
-     font-weight: bolder;
-     outline: none;
-     border: none;
-   }
-
-   .phone-button1{
-    padding: 5px 10px;
-    background: blue;
-    border-radius: 20px;
-    font-size: 15px;
-    font-weight: bolder;
-    outline: none;
-    border: none;
+  .phone-number{
+    display: inline-flex;
   }
-  .phone-button:hover{
-    color: brown;
-    background: white;
-
-  }
- 
-
-  .phone-button1 > a {
+  .white-font{
     color: white;
-    text-decoration: none;
   }
-   
-  .footer-section{
-    height: 80px;
-    width: 100vw;
-    border-bottom: white 20px solid;
-    border-radius: 30px;
-    background: orangered;
-  }
+  
   #footer-div{
     height: 50vh;
     
   }
-  .left-footer{
-    background: orangered
+  .footer{
+    background: #481111;
+    border-radius: 1rem;
+
+  }
+  .left-footer p{
+  color: white;  
   
   }
-  .right-footer{
-    background: orangered;
-    height: 100%;
+
+  .right-footer p{
+    color: white;
   }
   .white{
     background: whitesmoke;
@@ -338,24 +347,58 @@ background: darkblue;
     background: #2176ff;
     color: black;
   }
+  .brown{
+    background: #481111;
+    color: white;
+  }
+  .brown a{
+    color: white;
+  }
 
   .fa {
     padding-right: 50px;
     font-size: 40px;
     
   }
+  .fas{
+    padding-right: 50px;
+    font-size: 50px;
+    color: lawngreen;
+  }
+  .fab{
+    font-size: 50px;
+    color: white;
+    padding-right: 20px;
+  }
+  .fab:hover{
+    font-size: 70px;
+    
+  }
+  .far{
+    font-size: 50px;
+    color: turquoise;
+  }
  
   .fa:hover{
     transform: translateY(-10px);
   }
-  .fab{
-    font-size: 20px;
-    color: blue;
+  .fa-phone{
+    font-size: 10px;
   }
-  .fas{
-    padding-right: 50px;
-    font-size: 40px;
-    color: blue;
+ 
+
+  #phone{
+    font-size: 20px;
+    padding-left: 20px;
+  }
+ 
+  .fa-school{
+    color: rgb(150,75,0);
+  }
+  .fa-envelope{
+    padding-left: 20px;
+    font-size: 20px;
+    color: lawngreen
   }
   .fa-low-vision{
     font-size: 40px;
@@ -382,6 +425,33 @@ background: darkblue;
 .fa-vuejs:hover{
   transform: translateY(-10px);
 }
+#whatsapp{
+  position: relative;
+  top: 20%;
+  left: 75%;
+  
+  
+}
+
+#whatsapp .fa-whatsapp{
+  color: #25D366;
+  z-index: 999;
+}
+
+/* custom dropdown for eportal*/
+.custom-dropdown {
+  border: 3px solid #007BFF;   /* thicker blue border */
+}
+
+.custom-dropdown .dropdown-item {
+  border-bottom: 1px solid #ddd; /* line under each item */
+  padding: 10px 15px;
+}
+
+.custom-dropdown .dropdown-item:last-child {
+  border-bottom: none; /* remove line after the last item */
+}
+
 
 
 
@@ -391,10 +461,22 @@ background: darkblue;
      display: none;
 
   }
+  .head1{
+    font-weight: bolder;
+    font-size: 1.2rem;
+    color: blue;
+  }
   .footer-div{
     flex-direction: column;
     margin-top: 20px;
     margin-bottom: 20px;
+  }
+  #whatsapp{
+    position: relative;
+    top: 20%;
+    left: 50%;
+    
+    
   }
 
  }

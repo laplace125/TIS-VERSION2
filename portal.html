@@ -36,7 +36,7 @@
 
     
     <!----------image slider------------> 
-    <div id="carouselExampleSlidesOnly" class="carousel slide" data-ride="carousel">
+    <div id="carouselExampleSlidesOnly" class="carousel slide carousel-fade" data-interval="2000" data-ride="carousel">
       <div class="carousel-inner">
         <div class="carousel-item active">
           <img class="d-block w-100" src="./images/schfront.jpg">
@@ -109,15 +109,15 @@
           <a class="nav-link" href="./admission.html">Admission</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link active" href="./academics.html" >E-Portal<span class="sr-only">(current)</span></a>
-        </li> <!--
+          <a class="nav-link active" href="./portal.html" >E-Portal<span class="sr-only">(current)</span></a>
+        </li> 
         <li class="nav-item">
           <a class="nav-link " href="./gallery.html">Gallery</a>
         </li>
         <li class="nav-item">
           <a class="nav-link " href="./newsAndEvents.html">News &amp; Events</a>
         </li>
-        <li class="nav-item">
+  <!--    <li class="nav-item">
           <a class="nav-link " href="./hostelAccomodation.html">Hostel Accomodation</a>
         </li>  -->
         <li class="nav-item">
@@ -142,11 +142,11 @@
                 <a href="./index.html" ><li class="list-group-item ">Home</li></a>
                 <a href="./about.html"><li class="list-group-item ">About</li></a> 
                 <a href="./admission.html"><li class="list-group-item ">Admission</li></a>
-                <a href="./academics.html" style="border-bottom: darkblue solid 3px;"><li class="list-group-item active">E-Portal</li></a>
-                <!--
+                <a href="./portal.html" style="border-bottom: darkblue solid 3px;"><li class="list-group-item active">E-Portal</li></a>
+                
                 <a href="./gallery.html" ><li class="list-group-item ">Gallery </li></a>
                 <a href="./newsAndEvents.html"><li class="list-group-item ">News &amp; Events</li></a>
-                <a href="./hostelAccomodation.html"><li class="list-group-item ">Hostel Accomodation</li></a>
+        <!--   <a href="./hostelAccomodation.html"><li class="list-group-item ">Hostel Accomodation</li></a>
                 -->
                 <a href="./contact-us.html"><li class="list-group-item ">Contact Us</li></a>
             </ul>
@@ -161,23 +161,44 @@
 </div>
 <div class="container-fluid">
       <div class="row">
-        <aside class="col-sm-12 portal-background">
+        <aside class="col-md-12 col-lg-12 portal-background">
           <div style="display: flex; flex-direction: column; align-items: center;" data-aos="slide-left" data-aos-easing="ease-in-sine"
           data-aos-duration="2000">
-          <h1 style="color: blue;">Welcome to TIS Portal</h1>
-          
-        
-          <div class="card" style="width: 30vw;">
-            <img class="card-img-top" src="./images/portal-image.JPG" alt="Card image cap">
-            <div class="card-body">
+         
+        <div class="col-lg-4"></div>
+          <div class="card col-md-12 col-lg-4" >
+            
+            <div class="card-body bullet">
+              <h4 class="d-none d-lg-block" style="color: blue;">Welcome to TIS Portal</h4>
+              <p class="card-text">You can access the following on the portal</p>
+              <ul>
+                <li>
+                  <p>Check your result</p>
+                </li>
+                <li>
+                  <p>Pay school fees </p>
+                </li>
+                <li>
+                  <p>Attend live video class</p>
+                </li>
+                <li>
+                  <p>Watch recorded lessons</p>
+                </li>
+                <li>
+                  <p>Take online test and examination </p>
+                </li>
+                <li>
+                  <p>View assignment</p>
+                </li>
+                
+              </ul>
               <p class="card-text">To access the portal , you need a UserId and a password.</p>
-              <p class="card-text">If you have forgotten your UserId or password  <a href="./contact-us.html"><button class="phone-button"> Click here </button></a></p>
-              <p class="card-text">To proceed to the portal  <a href="https://tis.crownbirth.com/dashboard.php" target="_blank"><button class="phone-button">Click here</button></a>
+              <p class="card-text">If you have any difficulty using the portal or you have forgotten your UserId and Password, please contact the yuor class teacher.</p>
+              <p class="card-text">To proceed to the portal  <a href="https://tis.edutams.net/" target="_blank" style="color: red; text-decoration: none;">Click here</a>
               </p>
              </div>
+             <div class="col-lg-4"></div>
           </div>  
-
-
         </aside>
        
 
@@ -189,109 +210,166 @@
 
     
  
-<!-- Footer -->
-<footer class="page-footer font-small orange-red" data-aos="slide-down" data-aos-easing="ease-in-sine"
-data-aos-duration="300">
+<footer class="page-footer font-small orange-red">
 
+
+
+<br>
 <!-- Footer Elements -->
-<div class="container-fluid px-4 py-3">
+<div class="container px-4 footer">
 
   <!-- Grid row-->
   <div class="row">
 
+
     <!-- Grid column -->
     <!--Left Footer-->
-    <div class="col-md-6 left-footer">
+    <div class="col-md-6 left-footer px-5 py-3 ">
+      <h1 class="white-font">Contact Us:</h1>
 
-      <button id="footer-button" class="phone-button1">
-        Contact Us:</button>
-      <p></p>
       <label class="flabel" for="address"><strong>Address:</strong></label>
-      <button class="phone-button mb-4">114 , Hospital Road, Aiyegbami, Sagamu, Ogun State.</button>
-      <br>
-      <label class="flabel" for="Phone"><strong>Phone:</strong></label>
-      <a href="tel:+2348067023999"><button class="phone-button">+2348067023999</button></a>
-      <br>
-      <br>
-      <div class="footer-tel"><a href="tel:+2348037190719"><button class="phone-button">+2348037190719</button></a>
-      </div>
-      <br>
-      <div class="footer-tel"><a href="tel:+2348023733775"><button class="phone-button">+2348023733775</button></a>
-      </div>
+      <p>114 , Hospital Road, Aiyegbami, Sagamu, Ogun State, Nigeria.</p>
 
+      <label class="flabel" for="Phone"><strong>Phone:</strong></label>
+      <br>
+      <div class="phone-number white-font">+2348067023999 <a href="tel:+2348067023999">
+          <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+        </a></div>
+      <br>
+      <div class="phone-number white-font">+2348037190719 <a href="tel:+2348037190719">
+          <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+        </a></div>
+      <br>
+      <div class="phone-number white-font">+2348023733775 <a href="tel:+2348023733775">
+          <p class=""> <i class="fas fa-phone" id="phone"></i></p>
+        </a></div>
       <br>
       <label class="flabel" for="email"><strong>Email:</strong></label>
-      <button class="phone-button">transatlantic.edu.ng@gmail.com</button>
+      <br>
+      <div class="phone-number white-font">transatlantic.edu.ng@gmail.com<a href="transatlantic.edu.ng@gmail.com">
+        <i class="far fa-envelope"></i></a></div>
 
 
-
+      
     </div>
-    <!-- Right Footer-->
-    <div class="col-md-6 py-1 right-footer">
-      <div class="row">
-        <div class="col-sm-12">
-          <button id="footer-button" class="phone-button1">
-            Follow us on Social Media</button>
-        </div>
 
-        <div class="col-sm-12 mb-1">
-          <p></p>
-          <!-- Facebook -->
-          <label class="flabel" for="Phone"><strong>Facebook: </strong> </label>
-          <a href="https://www.facebook.com/transatlantic.tissagamu.5" target="_blank" class="fb-ic"><button
-              class="phone-button"><i class="fab fa-facebook-f fa-sm white-text   fa-2x"> </i></button></a>
+
+    <!-- Right Footer-->
+    <div class="col-md-6 px-5 py-3 right-footer">
+      
+      <div class="social-media">
+          <h1 class="white-font">Social Media</h1>
+        <!-- Facebook -->
+
+        <span>
+          <a href="https://www.facebook.com/transatlantic.tissagamu.5" target="_blank" class="fb-ic">
+            <i  class="fab fa-facebook-square"></i></a>
           </a>
-          <br>
-          <!-- Twitter -->
-          <label class="flabel" for="Phone"><strong>Twitter: </strong> </label>
+        </span>
+
+        <!-- Twitter -->
+        <span>
           <a href="https://twitter.com/TISSagamu?fbclid=IwAR2NcwVfiti1mdEPLuRrrgazNA62UHzjVBWa6Z8izoxHnrkAF1EKNpi2HZA"
             target="_blank" class="tw-ic">
-            <button class="phone-button"><i class="fab fa-twitter fa-sm white-text   fa-2x"> </i></button>
-
+            <i class="fab fa-twitter-square  white-text"></i>
           </a>
-          <br>
-          <!--Instagram-->
-          <label class="flabel" for="Phone"><strong>Instagram: </strong> </label>
+        </span>
+
+        <!--Instagram-->
+        <span>
           <a href="https://www.instagram.com/tis_sagamu/" target="_blank" class="ins-ic">
-            <button class="phone-button"> <i class="fab fa-instagram fa-sm white-text  fa-2x"> </i></button>
+            <i class="fab fa-instagram fa-sm white-text  fa-2x"> </i>
           </a>
-          <br>
-          <br>
-          <div>
-            <a href="./contact-us.html"><button class="phone-button"> Click here to message us , visit us or make
-                enquiries</button></a>
+        </span>
+        <div>
+          <a href="./contact-us.html" class="white-font"> Click here to message us , visit us or make
+            enquiries</a>
 
+        </div>
+        <div><!-- hitwebcounter Code START -->
+          <label class="flabel" for="email"><strong>visitors:</strong></label>
+<a href="#" target="#">
+<img src="https://hitwebcounter.com/counter/counter.php?page=7702447&style=0006&nbdigits=5&type=page&initCount=25000" title="Total Website Hits" Alt="Web Hits"   border="0" /></a></div>
+        </div>
+        
+      </div>
+      <div id="whatsapp">
+
+  
+        <!-- Trigger the modal with a button -->
+        <button type="button" class="btn" data-toggle="modal" data-target="#myModal" style="color: white;">Meet us on Whatsapp <i class="fab fa-whatsapp"></i></button>
+      
+        <!-- Modal -->
+        <div class="modal fade" id="myModal" role="dialog">
+          <div class="modal-dialog ">
+          
+            <!-- Modal content-->
+            <div class="modal-content">
+              <h4 class="modal-title mx-auto py-2 "></h4>
+              <div class="modal-header px-5"> 
+                <button type="button" class="close" data-dismiss="modal"><strong style="color: red;">&times;</strong></button>
+                
+              </div>
+              <div class="modal-body orange-red ">
+               <h5>Click to chat with:</h5>
+               <br>
+                  <a href="https://wa.link/lgk31p" target="_blank"><i class="fab fa-whatsapp"></i> Proprietor</a> 
+                 <br>
+                   <a href="https://wa.link/8iye51" target="_blank"><i class="fab fa-whatsapp"></i> Head Mistress</a>  
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+              </div>
+            </div>
+            
           </div>
         </div>
-      </div>
-
-    </div>
-    <!-- Grid column -->
-
+        
+      </div> 
+    </div> 
   </div>
   <!-- Grid row-->
+</div>
+   
+
+
+<br>
 
 </div>
 <!-- Footer Elements -->
-<div class="footer-div">
+<div class="footer-tile">
   <!-- Copyright -->
-  <div class="footer-copyright text-center py-2">© 2020
-    <button class="phone-button1"><a href="http://transatlantic-hall.com"> Transatlantic International
-        Schools</a></button>
+  <div class="footer-copyright text-center py-2 px-3">© 2020
+    <a href="http://transatlantic-hall.com" class="white-font"> Transatlantic International
+      Schools</a>
 
   </div>
   <!-- Copyright -->
+
 
   <!-- developer info -->
-  <div class="footer-copyright text-center py-1"> Developed by:
-    <button class="phone-button1"><a href="tel:+2348161314411"> Huptions-web</a></button>
+  <div class="footer-copyright text-center py-2 px-5"> Developed by:
+    <span></span> <a href="tel:+2348161314411" class="white-font">Huptions-web</a>
 
   </div>
+  <!-- developer info -->
+
 </div>
-<!-- Cdeveloper info -->
+
+
 
 </footer>
-<!-- Footer -->
+<!--End of Footer -->
+<!--Script to make bootstrap modal work with AOS-->
+<script>
+  $('#myModal').on("shown.bs.modal", function() {
+AOS.init({disable:true});
+});
+
+$('#myModal').on("hidden.bs.modal", function() {
+AOS.init({disable:false});
+});
+</script>
 
 <!---Hamburger menu-->
 <script src="./menu.js"></script>
